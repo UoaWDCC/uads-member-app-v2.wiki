@@ -78,7 +78,17 @@ cd backend
 yarn install
 ```
 
-3. Create a new terminal and install the necessary Frontend packages (Terminal 2)
+3. Run the Backend in Terminal 1
+
+**NOTE:** The command below should be run on the `uads-member-app-v2\backend` directory
+
+```sh
+yarn run dev
+```
+
+You should see a `Listening on port 3000` to verify that your backend is running correctly
+
+4. Create a new terminal and install the necessary Frontend packages (Terminal 2)
 
 **NOTE:** The 2 commands below should be run on the `uads-member-app-v2\web` directory
 
@@ -89,16 +99,6 @@ cd web
 ```sh
 yarn install
 ```
-
-4. Run the Backend in Terminal 1
-
-**NOTE:** The command below should be run on the `uads-member-app-v2\backend` directory
-
-```sh
-yarn run dev
-```
-
-You should see a `Listening on port 3000` to verify that your backend is running correctly
 
 4. Run the Frontend in Terminal 2
 
