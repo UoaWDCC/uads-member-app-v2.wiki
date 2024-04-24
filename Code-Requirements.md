@@ -10,7 +10,7 @@
 
 ### Types of Branches and Examples
 
-1. **feat:**
+**1. feat:**
 - Use this prefix when introducing a new feature or functionality to the project
 - Example: `UADS-18/feat/About-Page`
 2. fix:
