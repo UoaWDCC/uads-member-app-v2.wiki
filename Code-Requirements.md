@@ -10,9 +10,9 @@
 
 ### Types of Branches and Examples
 
-1. feat:
-  - Use this prefix when introducing a new feature or functionality to the project
-  - Example: `UADS-18/feat/About-Page`
+1. **feat:**
+- Use this prefix when introducing a new feature or functionality to the project
+- Example: `UADS-18/feat/About-Page`
 2. fix:
 - Use this prefix when addressing a bug or issue in the codebase.
 - Example: `UADS-31/fix/Fix-Authentication-Issue`
