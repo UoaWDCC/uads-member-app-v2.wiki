@@ -98,7 +98,7 @@ yarn install
 yarn run dev
 ```
 
-You should see a "Listening on port 3000" to verify that your backend is running correctly
+You should see a `Listening on port 3000` to verify that your backend is running correctly
 
 4. Run the Frontend in Terminal 2
 
@@ -108,4 +108,4 @@ You should see a "Listening on port 3000" to verify that your backend is running
 yarn run dev
 ```
 
-You should see a "http://localhost:5173/" URL link which you can click to launch the frontend
+You should see a `http://localhost:5173/` URL link which you can click to launch the frontend
