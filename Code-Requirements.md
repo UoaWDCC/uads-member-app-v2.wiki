@@ -13,22 +13,22 @@
 **1. feat:**
 - Use this prefix when introducing a new feature or functionality to the project
 - Example: `UADS-18/feat/About-Page`
-2. fix:
+**2. fix:**
 - Use this prefix when addressing a bug or issue in the codebase.
 - Example: `UADS-31/fix/Fix-Authentication-Issue`
-3. docs: Code comments or Changes to documentation
+**3. docs:** 
 - Use this prefix when making changes or additions to documentation, such as README files or code comments.
 - Example: `UADS-2/docs/Update-README`
-4. style: Formatting or Applying styling
+**4. style:**
 - Use this prefix when making cosmetic changes to the codebase such as formatting, indentation or anything CSS related
 - Example: `UADS-58/stlye/Format-Code`
-5. refactor: Refactoring code (eg: renaming variable)
+**5. refactor:**
 - Use this prefix when restructuring or optimizing existing code without changing its external behavioral such as renaming variables
 - Example: `UADS-98/refactor/Simplify-Authentication-Logic`
-6. test: 
+**6. test:**
 - Use this prefix when adding, modifying, or removing tests for the codebase.
 - Example: `UADS-45/test/Add-Unit-Tests`
-7. chore:
+**7. chore:**
 - Use this prefix for miscellaneous tasks or changes that do not fit into any other category, such as updating dependencies or configuring build tools.
 - Example: `UADS-115/chore/Update-Package-Dependencies`
 
@@ -40,25 +40,25 @@
 
 ### Types of Commits and Examples
 
-1. feat:
+**1. feat:**
 - Use this prefix when introducing a new feature or functionality to the project
 - Example: `UADS-18 feat: Implemented login functionality`
-2. fix:
+**2. fix:**
 - Use this prefix when addressing a bug or issue in the codebase.
 - Example: `UADS-31 fix: Fixed login functionality`
-3. docs: Code comments or Changes to documentation
+**3. docs:**
 - Use this prefix when making changes or additions to documentation, such as README files or code comments.
 - Example: `UADS-2 docs: Updated README file`
-4. style: Formatting or Applying styling
+**4. style:**
 - Use this prefix when making cosmetic changes to the codebase such as formatting, indentation or anything CSS related
 - Example: `UADS-58 stlye: Formatted code in about page`
-5. refactor: Refactoring code (eg: renaming variable)
+**5. refactor:**
 - Use this prefix when restructuring or optimizing existing code without changing its external behavioral such as renaming variables
 - Example: `UADS-98 refactor: Simplified the authentication logic`
-6. test: 
+**6. test:** 
 - Use this prefix when adding, modifying, or removing tests for the codebase.
 - Example: `UADS-45 test: Added unit tests for about page`
-7. chore:
+**7. chore:**
 - Use this prefix for miscellaneous tasks or changes that do not fit into any other category, such as updating dependencies or configuring build tools.
 - Example: `UADS-115 chore: Updateed package dependencies for backend`
 
