@@ -100,7 +100,7 @@ cd web
 yarn install
 ```
 
-4. Run the Frontend in Terminal 2
+5. Run the Frontend in Terminal 2
 
 **NOTE:** The command below should be run on the `uads-member-app-v2\web` directory
 
