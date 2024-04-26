@@ -2,9 +2,15 @@
 
 ## Milestone 1
 
+Sem 1 Week 9/10
+
 ## Milestone 2
 
+Sem 2 Week 4
+
 ## Final Demo
+
+Sem 2 Week 8
 
 <br />
 
