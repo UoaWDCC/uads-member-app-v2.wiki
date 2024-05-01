@@ -36,8 +36,7 @@
 
 ### General Rules for Commits
 
-1. Commits should follow the template `<Ticket-Number> <Type of Commit>: <Brief-Description>`
-
+Commits should follow the template `<Ticket-Number> <Type of Commit>: <Brief-Description>` and they should be a maximum of 50 characters.
 ### Types of Commits and Examples
 
 1. **feat:**
